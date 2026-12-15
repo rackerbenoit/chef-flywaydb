@@ -1,3 +1,11 @@
+> **⚠️ Unmaintained / archived**
+>
+> This cookbook is no longer maintained. It pins Flyway 5.2.4 (current: 13.x),
+> targets Chef 11–12 era tooling, and its CI has been removed. It remains
+> published on Chef Supermarket as-is (v7.3.1), but no further releases will
+> be made. If you want to revive it, fork it or contact the maintainer about
+> adoption.
+
 # Flywaydb Cookbook
 
 [![Cookbook Version](http://img.shields.io/cookbook/v/flywaydb.svg?style=flat-square)][supermarket]
